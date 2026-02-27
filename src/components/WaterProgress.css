@@ -1,0 +1,104 @@
+.water-progress-container {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.progress-circle {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 4px solid var(--glass-border);
+    position: relative;
+    overflow: hidden;
+    box-shadow:
+        inset 0 0 20px rgba(0, 0, 0, 0.5),
+        0 0 30px var(--primary-glow);
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.water-fill {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--water-gradient);
+    transition: height 1s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+}
+
+.wave {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 200%;
+    height: 40px;
+    background-repeat: repeat-x;
+    background-size: 50% 100%;
+}
+
+.wave1 {
+    background-image:
+        radial-gradient(ellipse at 50% 100%,
+            var(--secondary-color) 40%,
+            transparent 41%);
+    background-position: 0 0;
+    animation: wave 4s infinite linear;
+    opacity: 0.8;
+}
+
+.wave2 {
+    background-image:
+        radial-gradient(ellipse at 50% 100%,
+            var(--primary-color) 40%,
+            transparent 41%);
+    background-position: 25% 0;
+    animation: wave 6s infinite linear;
+    opacity: 0.6;
+    top: -15px;
+}
+
+.progress-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.percentage {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0;
+    line-height: 1;
+    background: linear-gradient(to bottom, #fff, var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.details {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+.goal-reached {
+    animation: float 3s ease-in-out infinite;
+    background: rgba(34, 197, 94, 0.2);
+    border: 1px solid rgba(34, 197, 94, 0.4);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    color: #4ade80;
+    font-weight: 600;
+    font-size: 1.1rem;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+}

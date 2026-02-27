@@ -1,0 +1,178 @@
+.settings-panel {
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.settings-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.settings-section label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.view-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.edit-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.edit-group .goal-input {
+    flex: 1 1 100%;
+    min-width: 0;
+}
+
+.edit-group .save-btn,
+.edit-group .cancel-btn {
+    flex: 1 0 auto;
+}
+
+.current-goal {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-color);
+    flex: 1;
+}
+
+.goal-input {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    padding: 0.8rem;
+    color: #fff;
+    font-size: 1.2rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.goal-input:focus {
+    border-color: var(--primary-color);
+}
+
+.edit-btn,
+.save-btn,
+.cancel-btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.edit-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.edit-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.save-btn {
+    background: var(--primary-color);
+    color: #000;
+}
+
+.save-btn:hover {
+    background: var(--secondary-color);
+    box-shadow: 0 0 15px var(--primary-glow);
+}
+
+.cancel-btn {
+    background: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--glass-border);
+}
+
+.cancel-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+}
+
+.divider {
+    height: 1px;
+    background: var(--glass-border);
+    margin: 0.5rem 0;
+}
+
+.reset-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: rgba(239, 68, 68, 0.1);
+    /* Red with opacity */
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #f87171;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+    background: rgba(239, 68, 68, 0.2);
+    border-color: #ef4444;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.2);
+}
+
+.confirm-reset {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.confirm-reset p {
+    color: #f87171;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.confirm-actions {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.confirm-yes {
+    flex: 1;
+    padding: 0.7rem;
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid #ef4444;
+    color: #f87171;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.confirm-yes:hover {
+    background: rgba(239, 68, 68, 0.35);
+}
+
+.confirm-no {
+    flex: 1;
+    padding: 0.7rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    color: var(--text-muted);
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.confirm-no:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
